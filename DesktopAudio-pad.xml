@@ -34,9 +34,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Desktop Audio</Program_Name>
-    <Program_Version>0.1.102</Program_Version>
+    <Program_Version>0.1.108</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Release_Day>30</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code />
@@ -46,17 +46,17 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>Windows 11</Program_OS_Support>
     <Program_Language>Russian</Program_Language>
-    <Program_Change_Info>Free TRON cover, 30.75-second animation, 2528 audio-reactive elements, five sound controls, detachable playlist, signed file delta updates.</Program_Change_Info>
+    <Program_Change_Info>Redwood cover with rotating controls, interactive procedural disco ball, detachable playlist with 75% listened marks and preserved player layout; signed delta updates.</Program_Change_Info>
     <Program_Specific_Category>Audio Players</Program_Specific_Category>
     <Program_Category_Class>Audio &amp; Multimedia::Audio File Players</Program_Category_Class>
     <Program_System_Requirements>Windows 11 x64. Internet connection required for internet radio and update checks.</Program_System_Requirements>
     <File_Info>
-      <Filename_Versioned>DesktopAudio-Setup-v0.1.102.exe</Filename_Versioned>
-      <Filename_Previous>DesktopAudio-Setup-v0.1.92.exe</Filename_Previous>
+      <Filename_Versioned>DesktopAudio-Setup-v0.1.108.exe</Filename_Versioned>
+      <Filename_Previous>DesktopAudio-Setup-v0.1.102.exe</Filename_Previous>
       <Filename_Generic />
-      <Filename_Long>DesktopAudio-Setup-v0.1.102.exe</Filename_Long>
-      <File_Size_Bytes>247461888</File_Size_Bytes>
-      <File_Size_K>241662</File_Size_K>
+      <Filename_Long>DesktopAudio-Setup-v0.1.108.exe</Filename_Long>
+      <File_Size_Bytes>247467520</File_Size_Bytes>
+      <File_Size_K>241668</File_Size_K>
       <File_Size_MB>236.00</File_Size_MB>
     </File_Info>
     <Expire_Info>
@@ -76,7 +76,7 @@
       <Char_Desc_80>Плеер Windows 11 с радио, плейлистами, эквалайзером и обложкой TRON.</Char_Desc_80>
       <Char_Desc_250>Desktop Audio — плеер Windows 11 x64: музыка, интернет-радио, плейлисты M3U8, эквалайзеры, компрессор и бесплатная анимированная обложка TRON. Поддерживает обновление без переустановки.</Char_Desc_250>
       <Char_Desc_450>Desktop Audio — плеер для Windows 11 x64. Музыка, радио, плейлисты, история и очередь, 20-полосный и параметрический эквалайзеры, компрессор, индивидуальные настройки звука треков и радиостанций. Бесплатные обложки «Классическая» и TRON. 14 дней полного Pro-доступа. Настройки сохраняются при обновлении.</Char_Desc_450>
-      <Char_Desc_2000>Desktop Audio — музыкальный плеер для Windows 11 x64. Локальные аудиофайлы, интернет-радио, плейлисты M3U/M3U8, очередь и история, рейтинги, 20-полосный и восьмиполосный параметрический эквалайзеры, стереокомпрессор, ReplayGain и индивидуальные профили звука треков и станций. 16 обложек; «Классическая» и TRON доступны бесплатно. В TRON 2528 элементов реагируют на реальный стереоспектр, не перекрывая персонажей, цикл видео 30,75 секунды. Отсоединяемый плейлист, мини-плееры и визуализации. 14 дней полного Pro-доступа, затем продолжает работать бесплатный режим. Pro — однократная покупка 200 ₽ через ЮKassa/СБП. При обновлении используется совместимая подписанная дельта либо полный файловый пакет с сохранением профиля. Официальный сайт desktopprog.ru.</Char_Desc_2000>
+      <Char_Desc_2000>Desktop Audio — музыкальный плеер для Windows 11 x64. Локальные аудиофайлы, интернет-радио, плейлисты M3U/M3U8, очередь и история, рейтинги, 20-полосный и восьмиполосный параметрический эквалайзеры, стереокомпрессор, ReplayGain и индивидуальные профили звука треков и станций. 16 обложек; «Классическая» и TRON доступны бесплатно. В TRON 2528 элементов реагируют на реальный стереоспектр, не перекрывая персонажей, цикл видео 30,75 секунды. Обложка «Красное дерево» с вращающимися ручками и интерактивный визуализатор «Диско-шар» без видео. Отсоединяемый плейлист отмечает прослушанные треки после 75% непрерывного воспроизведения, не меняя размеры основной части. Мини-плееры и визуализации. 14 дней полного Pro-доступа, затем продолжает работать бесплатный режим. Pro — однократная покупка 200 ₽ через ЮKassa/СБП. При обновлении используется совместимая подписанная дельта либо полный файловый пакет с сохранением профиля. Официальный сайт desktopprog.ru.</Char_Desc_2000>
     </Russian>
     <English>
       <Keywords>audio player, music, internet radio, playlist, M3U8, equalizer, visualization, Windows 11, Desktop Audio</Keywords>
@@ -84,26 +84,26 @@
       <Char_Desc_80>Windows 11 audio player with radio, playlists, equalizer and TRON cover.</Char_Desc_80>
       <Char_Desc_250>Desktop Audio plays music and internet radio on Windows 11 x64. M3U8 playlists, graphic and parametric equalizers, compressor, free animated TRON cover, and updates without reinstalling.</Char_Desc_250>
       <Char_Desc_450>Desktop Audio is a Windows 11 x64 music player with radio, M3U8 playlists, playback queue, history, 20-band graphic and 8-band parametric EQ, compressor and per-track or per-station sound settings. Classic and TRON covers are free. Full Pro access for 14 days. Settings are preserved on update.</Char_Desc_450>
-      <Char_Desc_2000>Desktop Audio is a Windows 11 x64 music player. Local audio files, internet radio, M3U/M3U8 playlists, playback queue, history, ratings, 20-band graphic and 8-band parametric equalizers, stereo compressor, ReplayGain and individual sound profiles for tracks and stations. 16 covers, including free Classic and TRON. TRON features 2528 sound-reactive elements behind the characters, a full 30.75-second animation cycle, five audio controls and tap-to-pause. Detachable playlist, visualizations and mini-players. A 14-day full Pro trial is available; free playback continues after the trial. Pro is a one-time 200 RUB purchase. Compatible signed delta or full-file updates preserve the profile without reinstalling. Official website: desktopprog.ru.</Char_Desc_2000>
+      <Char_Desc_2000>Desktop Audio is a Windows 11 x64 music player. Local audio files, internet radio, M3U/M3U8 playlists, playback queue, history, ratings, 20-band graphic and 8-band parametric equalizers, stereo compressor, ReplayGain and individual sound profiles for tracks and stations. 16 covers, including free Classic and TRON. TRON features 2528 sound-reactive elements behind the characters, a full 30.75-second animation cycle, five audio controls and tap-to-pause. Redwood cover with rotating controls; procedural cursor-controlled disco-ball visualizer without video. Detachable playlist retains player layout and marks tracks after 75% continuous playback. Visualizations and mini-players. A 14-day full Pro trial is available; free playback continues after the trial. Pro is a one-time 200 RUB purchase. Compatible signed delta or full-file updates preserve the profile without reinstalling. Official website: desktopprog.ru.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
       <Application_Info_URL>https://desktopprog.ru/down_win#desktop-audio</Application_Info_URL>
       <Application_Order_URL />
-      <Application_Screenshot_URL>https://desktopprog.ru/downloads/media/desktop-audio/10.jpg</Application_Screenshot_URL>
+      <Application_Screenshot_URL>https://desktopprog.ru/downloads/media/desktop-audio/12.jpg</Application_Screenshot_URL>
       <Application_Icon_URL>https://djspaceman0878-cyber.github.io/DesktopAudio/assets/DesktopAudio-icon-512.png</Application_Icon_URL>
       <Application_XML_File_URL>https://djspaceman0878-cyber.github.io/DesktopAudio/DesktopAudio-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://desktopprog.ru/downloads/files/desktop-audio-3a5cda7e82c8fa88fdc1594a4a8f49dc.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://desktopprog.ru/downloads/files/desktop-audio-9d1de9e63faa7fb93ffca3c7dfcad974.exe</Primary_Download_URL>
       <Secondary_Download_URL />
       <Additional_Download_URL_1 />
       <Additional_Download_URL_2 />
     </Download_URLs>
   </Web_Info>
   <Permissions>
-    <Distribution_Permissions>Unmodified copies of the public Desktop Audio 0.1.102 installer may be hosted by software catalogs with author attribution. The private author edition is not redistributable.</Distribution_Permissions>
+    <Distribution_Permissions>Unmodified copies of the public Desktop Audio 0.1.108 installer may be hosted by software catalogs with author attribution. The private author edition is not redistributable.</Distribution_Permissions>
     <EULA>The public edition includes free playback features. Additional Pro features are available during a 14-day trial or with Pro activation. Third-party components retain their respective licenses.</EULA>
   </Permissions>
 </XML_DIZ_INFO>
