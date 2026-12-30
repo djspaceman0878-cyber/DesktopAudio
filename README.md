@@ -4,7 +4,7 @@
 
 ## Скачать актуальную версию 0.1.117
 
-[Официальная страница Desktop Audio](https://desktopprog.ru/down_win#desktop-audio) · [Установщик 0.1.117](https://desktopprog.ru/downloads/files/desktop-audio-df43f6947007b6f0951fcd71aa21fd8d7.exe)
+[Официальная страница Desktop Audio](https://desktopprog.ru/down_win#desktop-audio) · [Установщик 0.1.117](https://desktopprog.ru/downloads/files/desktop-audio-df43f6947007b6f0951fcd71aa21fd8d.exe)
 
 Для установленной программы: **Настройки → О программе → Проверить обновления**. При совместимой версии используется подписанный дельта-пакет, при необходимости — полный файловый пакет без повторной установки. Настройки и плейлисты сохраняются.
 
